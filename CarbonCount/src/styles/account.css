@@ -1,0 +1,147 @@
+.account-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px;
+  background: url('../assets/bg-blur.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+.account-card {
+  width: 100%;
+  max-width: 1000px;
+  background: rgba(255, 255, 255, 0.547);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 30px 40px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.header-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.profile-icon {
+  font-size: 60px;
+  color: #4caf50;
+  background-color: #d0f5d0;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.account-text {
+  flex: 1;
+  padding-left: 20px;
+}
+
+.account-text h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.account-text h1 {
+  margin: 5px 0;
+  font-size: 24px;
+}
+
+.account-text p {
+  margin: 3px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.account-badge {
+  text-align: right;
+}
+
+.badge {
+  background-color: #c8facc;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2e7d32;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.change-pass {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.change-pass:hover {
+  background-color: #43a047;
+}
+
+.target-section {
+  margin-bottom: 30px;
+}
+
+.target-section h4 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.target-info {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.target-info .label {
+  font-weight: 500;
+  color: #444;
+}
+
+.target-info .value {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+.target-info .unit {
+  color: #666;
+}
+
+.status {
+  font-weight: bold;
+  color: red;
+  margin-top: 5px;
+}
+
+.achievement-section h4 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.achievement-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 15px;
+  color: #444;
+}

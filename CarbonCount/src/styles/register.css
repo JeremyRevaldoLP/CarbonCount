@@ -1,0 +1,141 @@
+body, html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  overflow-x: hidden;
+}
+
+.register-bg {
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 16px;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.register-glass {
+  margin-left: 150px;
+  margin-bottom: 45px;
+  margin-top: 50px;       
+  background: rgba(255, 255, 255, 0.547);
+  box-shadow: 0 8px 32px 0 rgba(31,38,135,0.18);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 26px 28px 24px 28px;  
+  min-width: 380px;
+  max-width: 200px; 
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  height: fit-content;
+}
+
+.register-glass h1 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  margin: 0 0 10px 0;
+  line-height: 1;
+  color: #111;
+  letter-spacing: -1px;
+}
+
+.register-bold {
+  display: block;
+  font-weight: 900;
+  font-size: 2.3rem;
+  margin: 0;
+  line-height: 0.5;
+}
+
+.register-subtitle {
+  font-size: 1rem;
+  color: #222;
+  margin-bottom: 8px;
+  margin-top: 18px;
+}
+
+.register-label {
+  font-size: 1.01rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  margin-top: 18px;
+  color: #222;
+  letter-spacing: 0.01em;
+}
+
+.register-input-wrapper {
+  position: relative;
+}
+
+.register-input {
+  width: 100%;
+  padding: 12px 36px 12px 0;
+  font-size: 1rem;
+  border: none;
+  border-bottom: 2px solid #222;
+  background: transparent;
+  color: #222;
+  outline: none;
+  margin-bottom: 6px;
+  font-weight: 500;
+  transition: border-color 0.2s;
+}
+
+.register-input:focus {
+  border-bottom: 2.5px solid #39b984;
+}
+
+.register-btn {
+  margin-top: 32px;
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.32);
+  color: #111;
+  font-weight: bold;
+  font-size: 1.12rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s;
+  letter-spacing: 0.03em;
+}
+
+.register-btn:hover {
+  background: rgba(90,196,136,0.18);
+}
+
+.register-bottom {
+  margin-top: 28px;
+  text-align: left;
+  font-size: 1rem;
+  color: #222;
+}
+
+.register-bottom a {
+  font-weight: bold;
+  color: #111;
+  text-decoration: underline;
+  margin-left: 2px;
+}
+
+@media (max-width: 768px) {
+  .register-bg {
+    justify-content: center;
+    align-items: center; 
+    padding-top: 40px; 
+    padding-bottom: 40px; 
+  }
+  .register-glass {
+    margin: 40px auto; 
+    min-width: 90vw;
+    max-width: 95vw; 
+    padding: 32px 16px; 
+    box-sizing: border-box; 
+  }
+}
